@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+langchain
+langchain_huggingface
+langchain_community
+pandas
+python-multipart
+transformers 
+huggingface_hub
+hf_xet
+sentence-transformers 
+chromadb
+langchain_chroma
+tiktoken
